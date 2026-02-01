@@ -1,0 +1,1022 @@
+@media screen and (min-width: 576px) {
+  /*          Navbar         */
+  .navbar-brand {
+    font-size: 19px;
+    line-height: 26px;
+  }
+  .navbar-toggler {
+    font-size: 22.5px;
+  }
+  nav ul li a {
+    margin-bottom: 16px;
+    font-size: 15px !important;
+    line-height: 23px !important;
+  }
+  .navbar-buttons {
+    gap: 11.25px !important;
+  }
+  .navbar-buttons button.nav-link {
+    margin-block: 0;
+  }
+  .navbar-buttons button {
+    font-size: 15px;
+    line-height: 23px;
+  }
+  nav button.signin {
+    padding: 11.25px 22.5px;
+  }
+  /*           Home            */
+  .home {
+    padding-top: 112.5px;
+    padding-bottom: 60px;
+  }
+  .home .container {
+    max-width: 1200px;
+    padding: 45px 22.5px;
+  }
+  .home .row {
+    gap: 30px;
+  }
+  .home .row h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+  }
+  .home .row .home-text p {
+    font-size: 15px;
+    margin-bottom: 22.5px;
+    max-width: 540px;
+  }
+  .home .row div.btns {
+    gap: 11.25px;
+  }
+  .home button {
+    width: auto !important;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .home button.start-game {
+    padding: 15px 30px;
+  }
+  .home button.watch-t {
+    padding: 15px 30px;
+  }
+  .home .row div.home-image {
+    margin-top: 30px;
+  }
+  .home-img {
+    max-width: 540px;
+    padding: 3.75px;
+    border-radius: 15px;
+  }
+  .home-img img {
+    height: 300px;
+    border-radius: 11.25px;
+  }
+  .home-img .badge-home {
+    bottom: -7.5%;
+    left: -4.2%;
+    padding: 22.5px;
+    border-radius: 7.5px;
+  }
+  .home-img .badge-home i {
+    font-size: 18.75px;
+    line-height: 1.4;
+    margin-right: 15px;
+  }
+  .home-img .badge-home .text-badge p:first-child {
+    font-size: 11.25px;
+  }
+  .home-image .badge-home .text-badge p:last-child {
+    font-size: 18.75px;
+    line-height: 1.4;
+  }
+  /* Our Games Section */
+  .our-games {
+    padding-block: 60px;
+  }
+  .our-games .container {
+    padding-inline: 22.5px;
+  }
+  .header {
+    margin-bottom: 45px;
+  }
+  .header p {
+    letter-spacing: 2.625px !important;
+    margin-bottom: 15px !important;
+    font-size: 13.125px !important;
+  }
+  .header p::before,
+  .header p::after {
+    width: 60px !important;
+    height: 3px !important;
+  }
+  .header p::before {
+    left: -80px !important;
+  }
+  .header p::after {
+    right: -80px !important;
+  }
+  .our-games .header h2 {
+    font-size: 33.75px;
+    line-height: 1.11111 !important;
+  }
+  .carousel-track {
+    margin-inline: -15px;
+  }
+  .our-games .carousel-track .carousel-item div.position-relative {
+    border-radius: 15px;
+    max-height: 450px;
+  }
+  .carousel-track .carousel-item .tags span {
+    font-size: 11.25px;
+    padding: 3.75px 11.25px;
+  }
+  .carousel-track .carousel-item .heading {
+    padding: 22.5px;
+  }
+  .carousel-track .carousel-item .heading h3 {
+    font-size: 16.875px;
+  }
+  .next-prev {
+    margin-top: 30px;
+    gap: 30px;
+  }
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 52.5px;
+    height: 52.5px;
+  }
+  .carousel-control-prev i,
+  .carousel-control-next i {
+    font-size: 18.75px;
+  }
+  .our-games .btn-game {
+    padding: 15px 30px;
+    width: auto !important;
+    border-radius: 7.5px;
+    font-size: 15px;
+  }
+  /* What We Do Section */
+  .what-we-do {
+    padding-top: 60px;
+    padding-bottom: 45px;
+  }
+  .what-we-do::before {
+    height: 2.5px;
+  }
+  .what-we-do .container {
+    max-width: 1200px;
+    padding-inline: 22.5px;
+  }
+  .what-we-do .header h2 {
+    font-size: 28.125px;
+    line-height: 1.2;
+    margin-bottom: 7.5px;
+  }
+  .what-we-do .header p.h-p {
+    font-size: 28.125px !important;
+    line-height: 1.2;
+    letter-spacing: 0 !important;
+  }
+  .what-we-do .row {
+    gap: 15px;
+  }
+  .what-we-do .col {
+    width: calc(50% - 7.5px);
+  }
+  .what-we-do .icon-card {
+    border-radius: 15px;
+    padding: 15px;
+  }
+  .what-we-do .icon-card .icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 7.5px;
+    margin-bottom: 11.25px;
+  }
+  .what-we-do .icon-card .w-h-large {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+  }
+  .what-we-do .icon-card .icon i {
+    font-size: 18.75px;
+  }
+  .what-we-do .icon-card .w-h-large i {
+    font-size: 22.5px;
+  }
+  .what-we-do .icon-card h3 {
+    font-size: 16.875px;
+  }
+  .what-we-do .top-left {
+    top: -22.5px;
+    left: -22.5px;
+  }
+  .what-we-do .icon-card:hover .top-left {
+    top: 15px;
+    left: 15px;
+  }
+  .what-we-do .bottom-right {
+    bottom: -22.5px;
+    right: -22.5px;
+  }
+  .what-we-do .icon-card:hover .bottom-right {
+    bottom: 15px;
+    right: 15px;
+  }
+  .what-we-do .image-card {
+    border-radius: 15px;
+  }
+  /*        Sponsors Section       */
+  .sponsors {
+    padding-block: 75px;
+  }
+  .sponsors div.p-inline {
+    padding-inline: 22.5px;
+  }
+  .sponsors .first-row {
+    margin-bottom: 15px;
+  }
+  .animation .animate-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 11.25px;
+    margin-right: 15px;
+  }
+  .fade-overlay {
+    width: 120px;
+  }
+  /*      Our Team Section      */
+  .our-team {
+    padding-block: 90px;
+  }
+  .our-team .container {
+    padding-inline: 22.5px;
+  }
+  .our-team .header {
+    margin-bottom: 60px;
+  }
+  .our-team .header .p-style {
+    letter-spacing: 3px;
+    font-size: 15px;
+  }
+  .our-team .header .p-style::before,
+  .our-team .header .p-style::after {
+    width: 60px;
+  }
+  .our-team .header h2 {
+    font-size: 45px;
+  }
+  .our-team .header .h-p {
+    font-size: 18.75px;
+    margin-top: 22.5px;
+  }
+  .our-team .row {
+    gap: 30px;
+  }
+  .our-team .card {
+    border-radius: 15px;
+  }
+  .our-team .team-member {
+    height: 300px;
+  }
+  .our-team .member-info {
+    padding: 22.5px;
+  }
+  .our-team .member-info h3 {
+    font-size: 18.75px;
+    margin-bottom: 3.75px;
+  }
+  .our-team .member-info p {
+    font-size: 13.125px;
+  }
+  .our-team .member-info p.prize {
+    font-size: 11.25px;
+  }
+  .our-team .member-info .rotate-text {
+    font-size: 16.875px;
+  }
+  /*     Contact Section     */
+  .contact {
+    padding-block: 90px;
+  }
+  .contact .container {
+    padding-inline: 22.5px;
+  }
+  .contact .header {
+    margin-bottom: 60px;
+  }
+  .contact .header .p-style {
+    letter-spacing: 3px !important;
+    font-size: 15px !important;
+  }
+  .contact .header .p-style::before,
+  .contact .header .p-style::after {
+    width: 60px;
+  }
+  .contact .header h2 {
+    font-size: 45px;
+  }
+  .contact .header .h-p {
+    font-size: 18.75px !important;
+    margin-top: 22.5px;
+    letter-spacing: 0 !important;
+  }
+  .contact .contact-content {
+    gap: 45px;
+  }
+  .contact .contact-card {
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+  }
+  .contact-card .content {
+    margin-bottom: 22.5px;
+  }
+  .contact-card .contact-icon {
+    width: 60px;
+    height: 60px;
+    margin-right: 22.5px;
+  }
+  .contact-icon i {
+    font-size: 22.5px;
+  }
+  .contact-card h3 {
+    font-size: 18.75px;
+  }
+  .contact-card p {
+    font-size: 15px;
+  }
+  .contact .community-card {
+    border-radius: 15px;
+    padding: 30px;
+  }
+  .community-card h3 {
+    font-size: 22.5px;
+    margin-bottom: 15px;
+  }
+  .community-card p {
+    margin-bottom: 22.5px;
+    font-size: 15px;
+  }
+  .community-card .community-icon {
+    width: 45px;
+    height: 45px;
+    margin-right: 15px;
+  }
+  .community-card .community-icon i {
+    font-size: 18.75px;
+  }
+  .contact .send-message {
+    border-radius: 15px;
+    padding: 30px;
+  }
+  .contact .send-message h3 {
+    font-size: 22.5px;
+    margin-bottom: 22.5px;
+  }
+  .contact form .row {
+    gap: 22.5px;
+    margin-bottom: 22.5px;
+  }
+  .contact form label {
+    font-size: 13.125px;
+    margin-bottom: 7.5px;
+  }
+  .contact form input,
+  .contact form select,
+  .contact form textarea {
+    padding: 11.25px 15px;
+    border-radius: 7.5px;
+    font-size: 15px;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    font-size: 15px;
+    line-height: 23px;
+  }
+  .contact form .email,
+  .contact form .subject,
+  .contact form .message,
+  .send-message .form-check {
+    margin-bottom: 22.5px;
+  }
+  .form-check input {
+    margin-right: 11.25px;
+    width: 18.75px;
+    height: 18.75px;
+    border-radius: 2px !important;
+  }
+  .send-message form button {
+    padding: 15px 22.5px;
+    border-radius: 7.5px;
+    font-size: 16.875px;
+  }
+  .send-message .support {
+    margin-top: 30px;
+    padding-top: 30px;
+  }
+  .send-message .support .row {
+    gap: 22.5px;
+  }
+  .support .col-6 {
+    max-width: calc(50% - 11.25px);
+  }
+  .support .col-6 div:first-child {
+    font-size: 22.5px;
+    margin-bottom: 3.75px;
+  }
+  .support .col-6 div:last-child {
+    font-size: 13.125px;
+  }
+  /*         footer        */
+  footer {
+    padding-block: 45px;
+  }
+  footer .container {
+    padding-inline: 22.5px;
+  }
+  footer .row {
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  footer .row .col-sm-6 {
+    width: calc(50% - 15px);
+  }
+  footer .row .text-main-color {
+    font-size: 18.75px;
+    margin-bottom: 22.5px;
+  }
+  footer .row p {
+    margin-bottom: 22.5px;
+    font-size: 15px;
+  }
+  footer .row .social-icons a {
+    min-width: auto;
+    min-height: auto;
+    font-size: 18.75px;
+    margin-right: 15px;
+  }
+  footer .row h4 {
+    font-size: 18.75px;
+    margin-bottom: 22.5px;
+  }
+  footer .row ul {
+    line-height: 1.4 !important;
+  }
+  footer .row ul li {
+    margin-bottom: 11.25px;
+  }
+  footer .row li a {
+    font-size: 15px;
+  }
+  footer .footer-bottom {
+    padding-top: 30px;
+  }
+  .footer-bottom p {
+    margin-bottom: 15px;
+    font-size: 15px;
+  }
+  .footer-bottom .privacy a {
+    margin-right: 22.5px;
+    font-size: 15px;
+    min-width: auto;
+    min-height: auto;
+  }
+}
+@media screen and (min-width: 768px) {
+  /*           Navbar           */
+  .navbar-toggler {
+    font-size: 24px;
+    padding: 3px 0px;
+  }
+  .navbar-brand {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  nav ul li a {
+    font-size: 16px !important;
+    line-height: 24px !important;
+  }
+  .navbar-buttons button {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  /*           Home            */
+  .home {
+    background-attachment: fixed;
+    padding-top: 120px;
+    padding-bottom: 64px;
+  }
+  .home .container {
+    max-width: 1280px;
+    padding: 0px 24px;
+  }
+  .home .row {
+    gap: 48px;
+  }
+  .home .row h1 {
+    font-size: 48px;
+    margin-bottom: 24px;
+  }
+  .home .row .home-text p {
+    font-size: 16px;
+    margin-bottom: 32px;
+    max-width: 576px;
+  }
+  .home button {
+    font-size: 16px;
+  }
+  .home button.start-game {
+    padding: 16px 32px;
+    border: 2px solid var(--main-color) !important;
+  }
+  .home button.watch-t {
+    padding: 16px 32px;
+  }
+  .home .row div.home-image {
+    margin-top: 32px;
+  }
+  .home-img {
+    max-width: 576px;
+    border-radius: 16px;
+  }
+  .home-img img {
+    height: 384px;
+    border-radius: 12px;
+  }
+  .home-img .badge-home {
+    bottom: -6.3%;
+    left: -4.2%;
+    padding: 24px;
+    border-radius: 8px;
+  }
+  .home-img .badge-home i {
+    font-size: 20px;
+  }
+  .home-img .badge-home .text-badge p:first-child {
+    font-size: 12px;
+  }
+  .home-image .badge-home .text-badge p:last-child {
+    font-size: 20px;
+  }
+  /*    Our Games Section    */
+  .our-games {
+    padding-block: 90px;
+  }
+  .header {
+    margin-bottom: 64px;
+  }
+  .header p {
+    letter-spacing: 3.2px !important;
+    font-size: 16px !important;
+  }
+  .header p::before,
+  .header p::after {
+    width: 64px !important;
+    height: 1.5px !important;
+  }
+  .our-games .header h2 {
+    font-size: 48px;
+    line-height: 1 !important;
+  }
+  .our-games .carousel-track .carousel-item {
+    flex: 0 0 50%;
+    padding-inline: 15px;
+  }
+  .our-games .carousel-track .carousel-item div.position-relative {
+    max-height: 300px;
+  }
+  .next-prev {
+    margin-top: 45px;
+  }
+  .our-games .btn-game {
+    font-size: 16.875px;
+  }
+  /* What We Do Section */
+  .what-we-do {
+    padding-top: 96px;
+    padding-bottom: 48px;
+  }
+  .what-we-do .container {
+    max-width: 1280px;
+    padding-inline: 24px;
+  }
+  .what-we-do .header h2,
+  .what-we-do .header p.h-p {
+    font-size: 36px !important;
+    line-height: 1.11111;
+  }
+  .what-we-do .row {
+    gap: 24px;
+  }
+  .what-we-do .col {
+    width: calc(50% - 12px);
+  }
+  .what-we-do .icon-card {
+    border-radius: 16px;
+    padding: 24px;
+  }
+  .what-we-do .icon-card .icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+  }
+  .what-we-do .icon-card .icon i {
+    font-size: 24px;
+  }
+  .what-we-do .icon-card h3 {
+    font-size: 20px;
+  }
+  .what-we-do .top-left {
+    top: -24px;
+    left: -24px;
+  }
+  .what-we-do .icon-card:hover .top-left {
+    top: 16px;
+    left: 16px;
+  }
+  .what-we-do .bottom-right {
+    bottom: -24px;
+    right: -24px;
+  }
+  .what-we-do .icon-card:hover .bottom-right {
+    bottom: 16px;
+    right: 16px;
+  }
+  .what-we-do .image-card {
+    border-radius: 16px;
+  }
+  /*        Sponsors Section       */
+  .sponsors {
+    padding-block: 80px;
+  }
+  .sponsors div.p-inline {
+    padding-inline: 24px;
+  }
+  .sponsors .first-row {
+    margin-bottom: 16px;
+  }
+  .animation .animate-img {
+    width: 96px;
+    height: 96px;
+    border-radius: 12px;
+    margin-right: 16px;
+  }
+  .fade-overlay {
+    width: 128px;
+  }
+  /*      Our Team Section      */
+  .our-team {
+    padding-block: 96px;
+  }
+  .our-team .container {
+    padding-inline: 24px;
+  }
+  .our-team .header {
+    margin-bottom: 64px;
+  }
+  .our-team .header .p-style {
+    letter-spacing: 3.2px;
+    font-size: 16px;
+  }
+  .our-team .header .p-style::before,
+  .our-team .header .p-style::after {
+    width: 64px;
+  }
+  .our-team .header h2 {
+    font-size: 48px;
+  }
+  .our-team .header .h-p {
+    font-size: 20px !important;
+    margin-top: 24px;
+  }
+  .our-team .row {
+    gap: 32px;
+  }
+  .our-team .col {
+    width: calc(50% - 16px);
+    padding-inline: 0;
+  }
+  .our-team .card {
+    border-radius: 16px;
+  }
+  .our-team .team-member {
+    height: 320px;
+  }
+  .our-team .member-info {
+    padding: 24px;
+  }
+  .our-team .member-info h3 {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+  .our-team .member-info p {
+    font-size: 14px;
+  }
+  .our-team .member-info p.prize {
+    font-size: 12px;
+  }
+  .our-team .member-info .rotate-text {
+    font-size: 18px;
+  }
+  /*     Contact Section     */
+  .contact {
+    padding-block: 96px;
+  }
+  .contact .container {
+    padding-inline: 24px;
+  }
+  .contact .header {
+    margin-bottom: 64px;
+  }
+  .contact .header .p-style {
+    letter-spacing: 3.2px !important;
+    font-size: 16px !important;
+  }
+  .contact .header .p-style::before,
+  .contact .header .p-style::after {
+    width: 64px;
+  }
+  .contact .header h2 {
+    font-size: 48px;
+  }
+  .contact .header .h-p {
+    font-size: 20px !important;
+    margin-top: 24px;
+    letter-spacing: 0 !important;
+  }
+  .contact .contact-content {
+    gap: 48px;
+  }
+  .contact .contact-card {
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 32px;
+  }
+  .contact-card .content {
+    margin-bottom: 24px;
+  }
+  .contact-card .contact-icon {
+    width: 64px;
+    height: 64px;
+    margin-right: 24px;
+  }
+  .contact-icon i {
+    font-size: 24px;
+  }
+  .contact-card h3 {
+    font-size: 20px;
+  }
+  .contact-card p {
+    font-size: 16px;
+  }
+  .contact .community-card {
+    border-radius: 16px;
+    padding: 32px;
+  }
+  .community-card h3 {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+  .community-card p {
+    margin-bottom: 24px;
+    font-size: 16px;
+  }
+  .community-card .community-icon {
+    width: 48px;
+    height: 48px;
+    margin-right: 16px;
+  }
+  .community-card .community-icon i {
+    font-size: 20px;
+  }
+  .contact .send-message {
+    border-radius: 16px;
+    padding: 32px;
+  }
+  .contact .send-message h3 {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+  .contact form .row {
+    gap: 0px;
+    margin-bottom: 24px;
+  }
+  .contact form label {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  .contact form input,
+  .contact form select,
+  .contact form textarea {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .contact form .email,
+  .contact form .subject,
+  .contact form .message,
+  .send-message .form-check {
+    margin-bottom: 24px;
+  }
+  .form-check input {
+    margin-right: 12px;
+    width: 20px;
+    height: 20px;
+    border-radius: 2.5px !important;
+  }
+  .send-message form button {
+    padding: 16px 24px;
+    border-radius: 8px;
+    font-size: 18px;
+  }
+  .send-message .support {
+    margin-top: 32px;
+    padding-top: 32px;
+  }
+  .send-message .support .row {
+    gap: 24px;
+  }
+  .support .col-6 {
+    max-width: calc(50% - 12px);
+  }
+  .support .col-6 div:first-child {
+    font-size: 24px;
+    margin-bottom: 4px;
+  }
+  .support .col-6 div:last-child {
+    font-size: 14px;
+  }
+  /*         footer        */
+  footer {
+    padding-block: 64px;
+  }
+  footer .container {
+    padding-inline: 24px;
+  }
+  footer .row {
+    gap: 32px;
+    margin-bottom: 48px;
+  }
+  footer .row .col-sm-6 {
+    width: calc(50% - 16px);
+  }
+  footer .row .text-main-color {
+    font-size: 20px;
+    margin-bottom: 24px;
+  }
+  footer .row p {
+    margin-bottom: 24px;
+    font-size: 16px;
+  }
+  footer .row .social-icons a {
+    font-size: 20px;
+    margin-right: 16px;
+  }
+  footer .row h4 {
+    font-size: 20px;
+    margin-bottom: 24px;
+  }
+  footer .row ul {
+    line-height: 1.5 !important;
+  }
+  footer .row ul li {
+    margin-bottom: 12px;
+  }
+  footer .row li a {
+    font-size: 16px;
+  }
+  footer .footer-bottom {
+    padding-top: 32px;
+  }
+  .footer-bottom p {
+    font-size: 16px;
+  }
+  .footer-bottom .privacy a {
+    margin-right: 24px;
+    font-size: 16px;
+  }
+}
+@media screen and (min-width: 992px) {
+  /*            Navbar            */
+  .navbar-expand-lg .navbar-collapse {
+    flex-basis: auto;
+    border-top: 0 !important;
+  }
+  nav ul.navbar-nav {
+    list-style: none !important;
+  }
+  nav ul li a {
+    margin-bottom: 0;
+    margin-right: 10px;
+  }
+  .navbar-buttons {
+    border-top: 0 !important;
+  }
+  .navbar-buttons button.nav-link {
+    font-size: 0;
+    padding-top: 7px;
+  }
+  .navbar-buttons button.nav-link i {
+    font-size: 18px;
+  }
+  nav button.signin {
+    white-space: nowrap;
+  }
+  /*            Home            */
+  .home .row .home-text {
+    flex: 1;
+    padding-left: 10px;
+  }
+  .home .row .home-image {
+    flex: 1;
+    padding-right: 10px !important;
+  }
+  .home .row h1 {
+    font-size: 60px;
+  }
+  .home-img .badge-home {
+    bottom: -6.3%;
+    left: -5.3%;
+  }
+  /*    Our Games Section    */
+  .our-games {
+    padding-block: 96px;
+  }
+  .our-games .container {
+    max-width: 1280px;
+  }
+  .header {
+    margin-bottom: 64px;
+  }
+  .header p {
+    letter-spacing: 3.2px !important;
+    font-size: 16px !important;
+  }
+  .header p::before,
+  .header p::after {
+    height: 2px !important;
+  }
+  .our-games .header h2 {
+    font-size: 48px;
+  }
+  .our-games .carousel-track .carousel-item {
+    flex: 0 0 33.3333%;
+    max-width: 33%;
+    padding-inline: 16px;
+  }
+  .our-games .carousel-track .carousel-item div.position-relative {
+    max-height: 260px;
+  }
+  .next-prev {
+    margin-top: 48px;
+  }
+  .our-games .btn-game {
+    padding: 16px 32px;
+    font-size: 18px;
+  }
+  /* What We Do Section */
+  .what-we-do .header h2,
+  .what-we-do .header p.h-p {
+    font-size: 48px !important;
+    line-height: 1;
+  }
+  .what-we-do .col {
+    width: calc(25% - 18px);
+  }
+  /*      Our Team Section      */
+  .our-team .container {
+    max-width: 1280px;
+  }
+  .our-team .header .h-p {
+    letter-spacing: 0 !important;
+    margin-bottom: 15px;
+  }
+  .our-team .col {
+    width: calc(25% - 24px);
+  }
+  /*     Contact Section     */
+  .contact .container {
+    max-width: 1280px;
+  }
+  .contact .contact-content {
+    gap: 24px;
+  }
+  .contact .contact-content .col-lg-6 {
+    width: calc(50% - 12px);
+  }
+  /*         footer        */
+  footer .container {
+    max-width: 1280px;
+  }
+  footer .row .col-sm-6 {
+    width: calc(25% - 24px);
+  }
+}
